@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Books
+title: Readings
 permalink: /books/
 ---
 
@@ -89,9 +89,11 @@ Here's a list of books, poetry, and essays that have influenced my thinking. I w
 - Alexander, Scott: _I Can Tolerate Anything Except The Outgroup_
 - Alexander, Scott: _The Categories Were Made For Man, Not Man For The Categories_
 - Asparouhova, Nadia: _Antimemetics: Why Some Ideas Resist Spreading_
+- Borretti, Fernando: _Possible Futures_
 - Guggolz, Sebastian: _Read Kafka_
 - Myers, John: _The housing theory of everything_
 - Orwell, George: _Notes on Nationalism_
+- Sutton, Richard: _The Bitter Lesson_
 
 ## Building Things
 
