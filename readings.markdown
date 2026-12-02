@@ -1,7 +1,9 @@
 ---
 layout: page
 title: Readings
-permalink: /books/
+permalink: /readings/
+redirect_from:
+  - /books/
 ---
 
 Here's a list of books, poetry, and essays that have influenced my thinking. I will update it as I keep finding more interesting works.

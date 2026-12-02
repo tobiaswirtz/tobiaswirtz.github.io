@@ -32,11 +32,12 @@ google_analytics: UA-82228530-2
 theme: minima
 plugins:
   - jekyll-feed
+  - jekyll-redirect-from
 
 header_pages:
   - writing.markdown
   - projects.markdown
-  - books.markdown
+  - readings.markdown
   - about.markdown
   
 
