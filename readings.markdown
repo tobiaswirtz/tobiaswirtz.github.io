@@ -25,6 +25,7 @@ Here's a list of books, poetry, and essays that have influenced my thinking. I w
 - Kafka, Franz: _The Metamorphosis_
 - Kafka, Franz: _The Trial_
 - Kafka, Franz: _The Zürau Aphorisms_
+- Kehlmann, Daniel: _Afrika_
 - Mann, Thomas: _Death in Venice_
 - Mann, Thomas: _Doktor Faustus_
 - Mann, Thomas: _The Magic Mountain_
